@@ -19,8 +19,9 @@ Naming:
 1.1. Memory cache
 1.2. File cache
 2. Failover mechanism using the local file cache
+3. Quick Start Tutorial (How to setup environment quickly and get demo run quickly)
 
 ## Phase III:
 ### Code polish
 1. Use object factories to create NamingService/ConfigService
-2. ...
+2. Multiple platform support (Linux, Windows, MacOS)
