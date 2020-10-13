@@ -15,13 +15,13 @@ Naming:
 
 ## Phase II:(**In progress**)
 ### Implement the handling mechanisms for network problems:
-1. Caching mechanism
-1.1. Memory cache
-1.2. File cache
-2. Failover mechanism using the local file cache
-3. Quick Start Tutorial (How to setup environment quickly and get demo run quickly)
+1. Caching mechanism (In plan)
+1.1. Memory cache (In plan)
+1.2. File cache (In plan)
+2. Failover mechanism using the local file cache (In plan)
+3. Quick Start Tutorial (How to setup environment quickly and get demo run quickly, finished)
 
 ## Phase III:
 ### Code polish
-1. Use object factories to create NamingService/ConfigService
+1. Use object factories to create NamingService/ConfigService (Finished)
 2. Multiple platform support (Linux, Windows, MacOS)
