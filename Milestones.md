@@ -25,3 +25,6 @@ Naming:
 ### Code polish
 1. Use object factories to create NamingService/ConfigService (Finished)
 2. Multiple platform support (Linux, Windows, MacOS)
+
+## Phase IV:(**In progress**)
+### Support for gRPC
